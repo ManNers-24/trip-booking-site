@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0077cc;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: #f0f0f0;
+}
+
+.btn {
+  background: #0077cc;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.trip-list {
+  list-style: none;
+  padding: 20px;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+form input, form select, form button {
+  padding: 10px;
+  margin-top: 5px;
+}

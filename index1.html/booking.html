@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Trip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Book Your Trip</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="trips.html">Trips</a>
+      <a href="booking.html">Book Now</a>
+    </nav>
+  </header>
+
+  <section>
+    <form id="bookingForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+
+      <label for="trip">Select Trip:</label>
+      <select id="trip" required>
+        <option value="Paris Getaway">Paris Getaway</option>
+        <option value="Safari in Kenya">Safari in Kenya</option>
+        <option value="Beach Holiday in Bali">Beach Holiday in Bali</option>
+      </select>
+
+      <label for="date">Travel Date:</label>
+      <input type="date" id="date" required>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+    <p id="confirmation"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
